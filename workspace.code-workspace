@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Code/AppSec/appsec.scripts"
+		},
+		{
+			"name": "appsec.scripts",
+			"path": "../../../../../Code/appsec.scripts"
+		}
+	],
+	"settings": {}
+}
