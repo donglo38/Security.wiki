@@ -1,0 +1,1 @@
+Yes we recommend usage of ephemeral variant.
